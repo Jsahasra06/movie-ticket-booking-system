@@ -2,7 +2,7 @@
 
 A starter full-stack MVP built with React + Vite, Java 21 + Spring Boot 3.3.6, Spring Data JPA, Spring Security password hashing, and PostgreSQL.
 
-## Features
+## Features of The Project
 - User registration and login (demo token/session response; password hashes stored with BCrypt)
 - Browse/search movies
 - Browse theatres, choose show dates and timings, and book shows
@@ -13,8 +13,8 @@ A starter full-stack MVP built with React + Vite, Java 21 + Spring Boot 3.3.6, S
 
 
 
-## Requirements Tech stack
-- Java 21
+## Required Tech stack
+- Java 21 or above
 - Maven 3.9+
 - Node.js 20+
 - PostgreSQL 15+
