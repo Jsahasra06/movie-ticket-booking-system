@@ -3,6 +3,8 @@ import { Routes, Route, Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from './api';
 import QRCode from 'qrcode';
 
+
+//Code for navBar
 function Nav({ user, onLogout }) {
   return (
     <nav>
@@ -22,6 +24,8 @@ function Nav({ user, onLogout }) {
   );
 }
 
+
+//code for Home page
 function Home() {
   const [movies, setMovies] = useState([]);
   const [search, setSearch] = useState('');
@@ -79,6 +83,7 @@ function Home() {
   );
 }
 
+//Code for Auth
 function Auth({ mode, setUser }) {
   const [form, setForm] = useState({ name: '', email: '', password: '' });
   const [error, setError] = useState('');
