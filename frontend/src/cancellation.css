@@ -1,0 +1,25 @@
+.history-heading,.history-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.history-heading h3{margin:0}
+.booking-status{border-radius:999px;padding:5px 10px;background:#20372c;color:#a8e8c2;font-size:10px;font-weight:800;letter-spacing:.8px}
+.booking-status.cancelled{background:#39272b;color:#e5a5ac}
+.history-cancelled{opacity:.76}
+.history-actions{margin-top:16px}
+.history-actions small{color:#858999}
+.cancel-button{background:transparent;border:1px solid #914b54;color:#f0a3aa;padding:8px 12px;font-size:12px}
+.cancel-button:hover{background:#39272b}
+.refund-details{color:#a8e8c2!important;font-size:13px}
+.refund-details span{color:#858999}
+.ticket-qr{display:flex;align-items:center;gap:16px;width:max-content;max-width:100%;margin-top:20px;padding:12px 18px 12px 12px;border:1px solid #353846;border-radius:14px;background:#10121a}
+.ticket-qr img,.qr-loading{width:120px;height:120px;border-radius:8px;background:#fff}
+.ticket-qr>div:last-child{display:grid;gap:6px}
+.ticket-qr .eyebrow{margin:0}
+.ticket-qr b{font-size:14px}
+.ticket-qr small{color:#858999}
+.qr-loading{border:10px solid #fff}
+@media(max-width:500px){.history-actions{align-items:flex-start;flex-direction:column}}
+.date-picker{display:flex;gap:10px;overflow-x:auto;padding:2px 0 18px}
+.date-option{display:grid;justify-items:center;gap:3px;min-width:76px;padding:10px 12px;border:1px solid #343744;border-radius:12px;background:#151720;color:#c5c8d3}
+.date-option span,.date-option small{color:#8f93a3;font-size:11px}
+.date-option strong{font:800 21px 'Manrope';color:#f7f7fb}
+.date-option.active{background:#332817;border-color:#f6a623}
+.date-option.active strong,.date-option.active span,.date-option.active small{color:#f6a623}
