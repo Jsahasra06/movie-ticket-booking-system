@@ -11,7 +11,9 @@ A starter full-stack MVP built with React + Vite, Java 21 + Spring Boot 3.3.6, S
 - View the logged-in user's bookings
 - Simulated payment confirmation (no real money/payment gateway)
 
-## Requirements
+
+
+## Requirements Tech stack
 - Java 21
 - Maven 3.9+
 - Node.js 20+
