@@ -9,6 +9,8 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.web.bind.annotation.*;
 import java.util.Map;
 
+
+//Logic for Controller Base URL 
 @RestController @RequestMapping("/api/auth")
 public class AuthController {
     private final UserRepository users;
