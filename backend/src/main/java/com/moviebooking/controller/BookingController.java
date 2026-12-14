@@ -9,6 +9,8 @@ import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.bind.annotation.*;
 import java.util.*;
 
+
+//Logic for Bookings
 @RestController @RequestMapping("/api/bookings")
 public class BookingController {
     private final BookingRepository bookings; private final UserRepository users;
